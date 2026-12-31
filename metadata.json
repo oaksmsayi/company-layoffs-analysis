@@ -1,0 +1,6 @@
+{
+  "name": "Company Layoffs Query App",
+  "description": "Educational database query portal demonstrating natural language questions, Cloud Functions, BigQuery, and visual analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
